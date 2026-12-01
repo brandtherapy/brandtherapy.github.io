@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release_id": "e1e2cde9d578",
+  "release_id": "77251733bd45",
   "brand": {
     "slug": "fp",
     "name": "Florian P."
@@ -9,10 +9,10 @@
     "version": "0.3.0-tagged",
     "mode": "approved_public_photo_snapshot",
     "application_consumption": "approved_only",
-    "approved_count": 36,
+    "approved_count": 38,
     "origin_counts": {
       "authentic": 19,
-      "ai_generated": 17
+      "ai_generated": 19
     }
   },
   "assets": [
@@ -1455,6 +1455,93 @@
         "display_height": 1400,
         "full_width": 1086,
         "full_height": 1448,
+        "format": "webp"
+      }
+    },
+    {
+      "id": "fp-ai-sunburst-cafe-20261110",
+      "title": "Florian P. AI-generated cafe conversation",
+      "origin_class": "ai_generated",
+      "ai_involvement": "full_generation",
+      "origin_label": "AI-generated",
+      "ai_label": "Fully AI-generated",
+      "asset_type": "candid",
+      "setting": "cafe conversation",
+      "mood": "attentive listening",
+      "orientation": "portrait",
+      "dimensions": "1024x1536",
+      "context_tags": [
+        "candid",
+        "conversation",
+        "ai_generated"
+      ],
+      "intended_uses": [
+        "social_feed",
+        "social_story",
+        "newsletter",
+        "website",
+        "presentation",
+        "layout_reference"
+      ],
+      "prohibited_uses": [
+        "documentary_claim",
+        "authentic_identity_canon"
+      ],
+      "alt_text": "Florian P. AI-generated cafe conversation. cafe conversation. attentive listening.",
+      "image": {
+        "small": "/fp/application/approved-photo-library/images/fp-ai-sunburst-cafe-20261110-5dd1bdbdf219-small.webp",
+        "display": "/fp/application/approved-photo-library/images/fp-ai-sunburst-cafe-20261110-5dd1bdbdf219-display.webp",
+        "full": "/fp/application/approved-photo-library/images/fp-ai-sunburst-cafe-20261110-5dd1bdbdf219-full.webp",
+        "small_width": 467,
+        "small_height": 700,
+        "display_width": 933,
+        "display_height": 1400,
+        "full_width": 1024,
+        "full_height": 1536,
+        "format": "webp"
+      }
+    },
+    {
+      "id": "fp-ai-sunburst-workshop-20261110",
+      "title": "Florian P. AI-generated workshop discussion",
+      "origin_class": "ai_generated",
+      "ai_involvement": "full_generation",
+      "origin_label": "AI-generated",
+      "ai_label": "Fully AI-generated",
+      "asset_type": "candid",
+      "setting": "workshop discussion",
+      "mood": "conversational speaking",
+      "orientation": "portrait",
+      "dimensions": "1024x1536",
+      "context_tags": [
+        "candid",
+        "workshop",
+        "conversation",
+        "ai_generated"
+      ],
+      "intended_uses": [
+        "social_feed",
+        "social_story",
+        "newsletter",
+        "website",
+        "presentation",
+        "layout_reference"
+      ],
+      "prohibited_uses": [
+        "documentary_claim",
+        "authentic_identity_canon"
+      ],
+      "alt_text": "Florian P. AI-generated workshop discussion. workshop discussion. conversational speaking.",
+      "image": {
+        "small": "/fp/application/approved-photo-library/images/fp-ai-sunburst-workshop-20261110-40467c27e814-small.webp",
+        "display": "/fp/application/approved-photo-library/images/fp-ai-sunburst-workshop-20261110-40467c27e814-display.webp",
+        "full": "/fp/application/approved-photo-library/images/fp-ai-sunburst-workshop-20261110-40467c27e814-full.webp",
+        "small_width": 467,
+        "small_height": 700,
+        "display_width": 933,
+        "display_height": 1400,
+        "full_width": 1024,
+        "full_height": 1536,
         "format": "webp"
       }
     }

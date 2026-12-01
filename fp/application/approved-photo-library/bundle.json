@@ -1,5 +1,5 @@
 {
-  "release_id": "e1e2cde9d578",
+  "release_id": "77251733bd45",
   "approved_ids": [
     "fp-ai-004",
     "fp-auth-001",
@@ -36,7 +36,9 @@
     "fp-natural-20261015-05",
     "fp-natural-20261015-06",
     "fp-natural-20261015-09",
-    "fp-natural-20261015-10"
+    "fp-natural-20261015-10",
+    "fp-ai-sunburst-cafe-20261110",
+    "fp-ai-sunburst-workshop-20261110"
   ],
   "files": [
     {
@@ -85,6 +87,21 @@
       "sha256": "e0e34d913b74fbc6705cbad02077f8e1fe18fbccfa37f1915003c8930bf0d22a"
     },
     {
+      "path": "approved-photo-library/images/fp-ai-006-1a0c9ca01583-display.webp",
+      "bytes": 107168,
+      "sha256": "6ef583ff5586a55375019c0214dbd794337212f0a3cd226ac93189101c76de47"
+    },
+    {
+      "path": "approved-photo-library/images/fp-ai-006-1a0c9ca01583-full.webp",
+      "bytes": 489200,
+      "sha256": "e251cd6033b0f01b8cd35abd93e11258e3bfdb8084e9f1f00472ee14d93006f9"
+    },
+    {
+      "path": "approved-photo-library/images/fp-ai-006-1a0c9ca01583-small.webp",
+      "bytes": 34746,
+      "sha256": "4ba691be5530d86bffb88e8f8e80a321f871c51bc26c94db1074dfec8e7838da"
+    },
+    {
       "path": "approved-photo-library/images/fp-ai-006-a3476819f4e6-display.webp",
       "bytes": 109056,
       "sha256": "00acc769be69bf49219fbb2320c0dc695055af3466f227db3332aff757a7db80"
@@ -113,6 +130,21 @@
       "path": "approved-photo-library/images/fp-ai-008-6c9cd765b17a-small.webp",
       "bytes": 35068,
       "sha256": "029fc75929635a1619f6164049a7c89e2e02bed751b219df7d98034a07551a20"
+    },
+    {
+      "path": "approved-photo-library/images/fp-ai-008-a855e45b5ba4-display.webp",
+      "bytes": 138258,
+      "sha256": "ac5901c7be327191649ffca8290551ef43adbf5b5c7ba8c4dc3c21c1db040be6"
+    },
+    {
+      "path": "approved-photo-library/images/fp-ai-008-a855e45b5ba4-full.webp",
+      "bytes": 722788,
+      "sha256": "2be863779559bb5e3f0611c42e72bd36c1194269328f872858fe3460004b0941"
+    },
+    {
+      "path": "approved-photo-library/images/fp-ai-008-a855e45b5ba4-small.webp",
+      "bytes": 35406,
+      "sha256": "07e4f444396a36af449bacef4aa824564844f2bfb2d8214cfd952b4605902484"
     },
     {
       "path": "approved-photo-library/images/fp-ai-009-ddf5975625c9-display.webp",
@@ -233,6 +265,36 @@
       "path": "approved-photo-library/images/fp-ai-016-9c4dfec89069-small.webp",
       "bytes": 28532,
       "sha256": "631e92e9a4164f0f43e5a9c4396c2933bbedddf8abfa1727ea8d0d1855d9fc45"
+    },
+    {
+      "path": "approved-photo-library/images/fp-ai-sunburst-cafe-20261110-5dd1bdbdf219-display.webp",
+      "bytes": 95702,
+      "sha256": "73d4b0f3adfcd9fb57366ca0f3504028887b8068d98c1329744a21204fa1f33e"
+    },
+    {
+      "path": "approved-photo-library/images/fp-ai-sunburst-cafe-20261110-5dd1bdbdf219-full.webp",
+      "bytes": 249398,
+      "sha256": "90e4bcee28e9294c2f72e944cb8ef77ca4ec7718315ed5d3d970728d6e67f429"
+    },
+    {
+      "path": "approved-photo-library/images/fp-ai-sunburst-cafe-20261110-5dd1bdbdf219-small.webp",
+      "bytes": 31740,
+      "sha256": "178999eb9a723b3ff9e46be8d45d18fed53e45ae78ee3360f83ab7179bb0a2ba"
+    },
+    {
+      "path": "approved-photo-library/images/fp-ai-sunburst-workshop-20261110-40467c27e814-display.webp",
+      "bytes": 89730,
+      "sha256": "517c1460d72044c7bd2e8c3604717fa94a2b0435392c5ff765f65148f5e3acac"
+    },
+    {
+      "path": "approved-photo-library/images/fp-ai-sunburst-workshop-20261110-40467c27e814-full.webp",
+      "bytes": 230172,
+      "sha256": "3acc4888bfffe721b1589780e29768b16e583872edf334812ef38965eb666c51"
+    },
+    {
+      "path": "approved-photo-library/images/fp-ai-sunburst-workshop-20261110-40467c27e814-small.webp",
+      "bytes": 26342,
+      "sha256": "55d096cda9579d7dd5026c3fe4c716175ef150621aa3fd85120d812137adab1e"
     },
     {
       "path": "approved-photo-library/images/fp-auth-001-4ca57fcc0ca7-display.webp",
@@ -581,8 +643,8 @@
     },
     {
       "path": "approved-photo-library/manifest.json",
-      "bytes": 48715,
-      "sha256": "96876b7e2ce13c3a68c5196d6dffb9f8f7ca4fc7980b9de0dd388061992805da"
+      "bytes": 51781,
+      "sha256": "e4696b2fa8df342f1475142d460f8bddaf053d92c9aad00e438da2c667b9abb0"
     },
     {
       "path": "approved-photo-library/photo-library.css",
@@ -596,8 +658,8 @@
     },
     {
       "path": "images.html",
-      "bytes": 84553,
-      "sha256": "302d4c0a6f7a0a1c3663afb7759425b8bc2783f68908cdc04789d8d34fb32f4f"
+      "bytes": 89615,
+      "sha256": "bf751d409d6e230219af2edd96277e3ef6b3fbb0f014279cc631bb8c98736272"
     }
   ]
 }
